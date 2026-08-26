@@ -2,22 +2,18 @@
 
 ## 📌 About the Project
 
-This repository contains a **web application project** that I explored as part of my learning journey in web development.
+This repository contains a **web application project** developed as part of my learning journey in web development.
 
-The project includes both **frontend and backend components**, giving me an opportunity to understand how different parts of a web application are organized and work together.
+The project includes **frontend and backend components** and helped me gain practical experience in understanding how a web application is structured and how different components work together.
 
-## 🎯 Learning Objectives
+## 🎯 Project Highlights
 
-Through this project, I explored:
-
-* Frontend development
-* Backend structure and integration
-* Web application architecture
-* React/Vite project structure
-* Tailwind CSS for styling
-* Package management using npm
-* Working with frontend and backend files
-* Running and managing a web application
+* Frontend and backend integration
+* Web application development
+* Responsive user interface
+* Project structure and configuration
+* Modern web development tools
+* Practical implementation of web concepts
 
 ## 🛠️ Technologies Used
 
@@ -27,7 +23,6 @@ Through this project, I explored:
 * **Tailwind CSS**
 * **Node.js**
 * **npm**
-* **Frontend & Backend**
 
 ## 📂 Project Structure
 
@@ -42,33 +37,26 @@ Through this project, I explored:
 └── vite.config.js
 ```
 
-## 🤝 Development & Guidance
-
-This project was developed as part of my learning process with **AI assistance and mentor guidance**.
-
-The guidance helped me understand the project structure, implementation approach, technologies used, and how frontend and backend components work together.
-
-This repository is shared as a **learning and practice project**, rather than presenting it as a completely independent project.
-
 ## 🌱 What I Learned
 
-Working on this project helped me gain practical exposure to:
+Through this project, I gained practical experience in:
 
 * Web application development
 * Frontend and backend concepts
-* Vite-based project setup
-* Tailwind CSS
 * JavaScript development
-* Project configuration
-* Understanding how different components of a web application connect
+* Vite project setup
+* Tailwind CSS
+* Package management using npm
+* Project organization and configuration
+* Debugging and problem-solving
 
 ## 🚀 Learning Journey
 
-This project gave me an opportunity to explore modern web development tools and understand the workflow involved in creating a web application.
+This project provided an opportunity to **learn, practice, and apply web development concepts** in a practical environment.
 
-I look forward to applying what I learned here to **build more projects independently and strengthen my development skills**.
+It strengthened my understanding of modern web technologies and encouraged me to continue building more projects and improving my development skills.
 
-> **Learn → Explore → Practice → Build 🚀**
+> **Learn → Practice → Build → Improve 🚀**
 
 ## 👩‍💻 Author
 
