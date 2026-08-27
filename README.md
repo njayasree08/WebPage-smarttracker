@@ -44,11 +44,8 @@ Through this project, I gained practical experience in:
 * Web application development
 * Frontend and backend concepts
 * JavaScript development
-* Vite project setup
-* Tailwind CSS
 * Package management using npm
 * Project organization and configuration
-* Debugging and problem-solving
 
 ## 🚀 Learning Journey
 
