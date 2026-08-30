@@ -1,9 +1,3 @@
-https://smart-expense-tracke-rfxr.bolt.host/
-
-
-Refer Zip File : **Smart expense Tracker.zip**
-
-
 # 🌐 Web Application Project
 
 ## 📌 About the Project
@@ -21,27 +15,6 @@ The project includes **frontend and backend components** and helped me gain prac
 * Modern web development tools
 * Practical implementation of web concepts
 
-## 🛠️ Technologies Used
-
-* **HTML**
-* **JavaScript**
-* **Vite**
-* **Tailwind CSS**
-* **Node.js**
-* **npm**
-
-## 📂 Project Structure
-
-```text
-├── backend/
-├── src/
-├── dist/
-├── index.html
-├── package.json
-├── package-lock.json
-├── tailwind.config.js
-└── vite.config.js
-```
 
 ## 🌱 What I Learned
 
